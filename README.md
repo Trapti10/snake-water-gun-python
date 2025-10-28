@@ -3,7 +3,7 @@
 A simple **Snake, Water, Gun** game implemented in Python. It's a fun text-based game where you play against the computer.
 
 ## 🎮 Game Rules
-- **Snake drinks Water → Snake wins**  
+- **Snake drinks Water → Snake wins** 
   (If you choose Snake and the computer chooses Water, you win.)  
 - **Water douses Gun → Water wins**  
   (If you choose Water and the computer chooses Gun, you win.)  
